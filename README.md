@@ -1,0 +1,2 @@
+# College-event-management
+A full stack College Event Management System built using React.js, Tailwind CSS, Framer Motion, Axios, FastAPI, SQLAlchemy, SQLite/MySQL, and JWT Authentication. The platform supports role-based access control (Admin/User), event creation with image uploads, ticket booking with seat management, advanced event filtering, protected APIs, responsive dashboard UI, and real-time frontend-backend integration.

@@ -1,12 +1,13 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 from urllib.parse import quote_plus
+import os
 
-MYSQL_USER = "root"
-MYSQL_PASSWORD = quote_plus("Forreal@17")
-MYSQL_HOST = "localhost"
-MYSQL_PORT = "3306"
-MYSQL_DATABASE = "event_db"
+MYSQL_USER = os.getenv("MYSQLUSER")
+MYSQL_PASSWORD = quote_plus(os.getenv("MYSQLPASSWORD"))
+MYSQL_HOST = os.getenv("MYSQLHOST")
+MYSQL_PORT = os.getenv("MYSQLPORT")
+MYSQL_DATABASE = os.getenv("MYSQLDATABASE")
 
 DATABASE_URL = f"mysql+pymysql://{MYSQL_USER}:{MYSQL_PASSWORD}@{MYSQL_HOST}:{MYSQL_PORT}/{MYSQL_DATABASE}"
 
